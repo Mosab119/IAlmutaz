@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "siteName": "إبراهيم بن صالح المعتاز",
+    "defaultTitle": "إبراهيم بن صالح المعتاز — أبحاث الهندسة الكيميائية والتحلية",
+    "defaultDescription": "الصفحة الأكاديمية للأستاذ الدكتور إبراهيم بن صالح المعتاز — الأبحاث والمشاريع والإنجازات والمدونة."
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "about": "نبذة",
+    "publications": "الأبحاث",
+    "projects": "المشاريع",
+    "achievements": "الإنجازات",
+    "blog": "المدونة",
+    "contact": "تواصل",
+    "search": "بحث",
+    "searchPlaceholder": "ابحث في الأبحاث والمشاريع والمدونة…",
+    "openMenu": "فتح القائمة",
+    "closeMenu": "إغلاق القائمة",
+    "switchLanguage": "English"
+  },
+  "theme": {
+    "light": "فاتح",
+    "dark": "داكن",
+    "system": "النظام",
+    "toggle": "تبديل المظهر"
+  },
+  "home": {
+    "hero": {
+      "viewCV": "عرض السيرة الذاتية",
+      "contactMe": "تواصل معي"
+    },
+    "stats": {
+      "publications": "بحثًا منشورًا",
+      "citations": "استشهادًا",
+      "projects": "مشروعًا"
+    },
+    "sections": {
+      "featuredPublications": "أبحاث مختارة",
+      "featuredAchievements": "إنجازات مختارة",
+      "viewAll": "عرض الكل"
+    }
+  },
+  "about": {
+    "title": "نبذة",
+    "biography": "السيرة الذاتية",
+    "timeline": "المسيرة الأكاديمية",
+    "skills": "المهارات والاهتمامات البحثية",
+    "downloadCV": "تحميل السيرة الذاتية",
+    "print": "طباعة الصفحة",
+    "timelineTypes": {
+      "education": "التعليم",
+      "position": "المناصب",
+      "affiliation": "الانتماءات"
+    }
+  },
+  "publications": {
+    "title": "الأبحاث",
+    "filters": {
+      "all": "الكل",
+      "year": "السنة",
+      "type": "النوع",
+      "tag": "الموضوع",
+      "search": "ابحث في العناوين والملخصات",
+      "clear": "مسح التصفية",
+      "view": "العرض"
+    },
+    "types": {
+      "journal": "مجلة",
+      "conference": "مؤتمر",
+      "preprint": "مسودة",
+      "book_chapter": "فصل كتاب"
+    },
+    "card": {
+      "abstract": "الملخص",
+      "hideAbstract": "إخفاء الملخص",
+      "bibtex": "BibTeX",
+      "pdf": "PDF",
+      "doi": "DOI",
+      "copyBibtex": "نسخ BibTeX",
+      "copied": "تم النسخ!",
+      "citations": "استشهادًا"
+    },
+    "empty": "لا توجد أبحاث مطابقة للتصفية."
+  },
+  "projects": {
+    "title": "المشاريع",
+    "status": {
+      "ongoing": "جاري",
+      "completed": "منتهي",
+      "planned": "مخطط"
+    },
+    "labels": {
+      "team": "الفريق",
+      "funding": "التمويل",
+      "dates": "الفترة",
+      "relatedPublications": "أبحاث ذات صلة"
+    }
+  },
+  "achievements": {
+    "title": "الإنجازات",
+    "categories": {
+      "all": "الكل",
+      "award": "الجوائز",
+      "grant": "المنح",
+      "membership": "العضويات",
+      "talk": "محاضرات مدعوّة",
+      "other": "أخرى"
+    }
+  },
+  "blog": {
+    "title": "المدونة",
+    "readingTime": "{minutes} دقيقة قراءة",
+    "toc": "محتويات المقال",
+    "share": "مشاركة",
+    "copyLink": "نسخ الرابط",
+    "publishedOn": "نُشر في {date}"
+  },
+  "contact": {
+    "title": "تواصل",
+    "subtitle": "البريد والهاتف والحسابات الأكاديمية — أو اترك رسالتك أدناه.",
+    "email": "البريد الإلكتروني",
+    "phone": "الهاتف",
+    "office": "المكتب",
+    "responseNote": "أرد عادةً على الاستفسارات الأكاديمية خلال ٣–٥ أيام عمل.",
+    "form": {
+      "name": "الاسم",
+      "email": "البريد الإلكتروني",
+      "subject": "الموضوع",
+      "message": "الرسالة",
+      "submit": "إرسال",
+      "sending": "جارٍ الإرسال…",
+      "success": "شكرًا — تم إرسال رسالتك.",
+      "error": "حدث خطأ. يرجى المحاولة مرة أخرى."
+    },
+    "social": {
+      "scholar": "Google Scholar",
+      "orcid": "ORCID",
+      "researchgate": "ResearchGate",
+      "linkedin": "LinkedIn",
+      "twitter": "Twitter / X",
+      "github": "GitHub"
+    }
+  },
+  "admin": {
+    "title": "لوحة التحكم",
+    "login": "تسجيل الدخول",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "signIn": "دخول",
+    "signOut": "خروج",
+    "dashboard": "اللوحة",
+    "publications": "الأبحاث",
+    "projects": "المشاريع",
+    "achievements": "الإنجازات",
+    "posts": "المقالات",
+    "cv": "السيرة والملف",
+    "inbox": "صندوق الرسائل",
+    "importBib": "استيراد BibTeX",
+    "new": "إضافة",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "confirmDelete": "هل أنت متأكد من الحذف؟",
+    "bibtex": {
+      "drop": "أسقط ملف .bib هنا أو انقر للرفع",
+      "parsed": "تم تحليل {count} مدخلاً",
+      "import": "استيراد {count} مدخلاً",
+      "paste": "…أو الصق BibTeX هنا"
+    }
+  },
+  "footer": {
+    "madeBy": "© {year} إبراهيم بن صالح المعتاز. جميع الحقوق محفوظة."
+  },
+  "common": {
+    "loading": "جارٍ التحميل…",
+    "error": "حدث خطأ.",
+    "back": "رجوع",
+    "readMore": "اقرأ المزيد"
+  }
+}

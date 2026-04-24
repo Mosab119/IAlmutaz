@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "siteName": "Ibrahim bin Saleh Al-Mutaz",
+    "defaultTitle": "Ibrahim bin Saleh Al-Mutaz — Chemical Engineering & Desalination Research",
+    "defaultDescription": "Academic homepage of Ibrahim bin Saleh Al-Mutaz — publications, projects, achievements and blog."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "publications": "Publications",
+    "projects": "Projects",
+    "achievements": "Achievements",
+    "blog": "Blog",
+    "contact": "Contact",
+    "search": "Search",
+    "searchPlaceholder": "Search publications, projects, posts…",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "switchLanguage": "العربية"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "toggle": "Toggle theme"
+  },
+  "home": {
+    "hero": {
+      "viewCV": "View CV",
+      "contactMe": "Contact Me"
+    },
+    "stats": {
+      "publications": "Publications",
+      "citations": "Citations",
+      "projects": "Projects"
+    },
+    "sections": {
+      "featuredPublications": "Featured Publications",
+      "featuredAchievements": "Featured Achievements",
+      "viewAll": "View all"
+    }
+  },
+  "about": {
+    "title": "About",
+    "biography": "Biography",
+    "timeline": "Academic Timeline",
+    "skills": "Skills & Research Interests",
+    "downloadCV": "Download CV",
+    "print": "Print this page",
+    "timelineTypes": {
+      "education": "Education",
+      "position": "Position",
+      "affiliation": "Affiliation"
+    }
+  },
+  "publications": {
+    "title": "Publications",
+    "filters": {
+      "all": "All",
+      "year": "Year",
+      "type": "Type",
+      "tag": "Topic",
+      "search": "Search titles and abstracts",
+      "clear": "Clear filters",
+      "view": "View"
+    },
+    "types": {
+      "journal": "Journal",
+      "conference": "Conference",
+      "preprint": "Preprint",
+      "book_chapter": "Book Chapter"
+    },
+    "card": {
+      "abstract": "Abstract",
+      "hideAbstract": "Hide abstract",
+      "bibtex": "BibTeX",
+      "pdf": "PDF",
+      "doi": "DOI",
+      "copyBibtex": "Copy BibTeX",
+      "copied": "Copied!",
+      "citations": "citations"
+    },
+    "empty": "No publications match your filters."
+  },
+  "projects": {
+    "title": "Projects",
+    "status": {
+      "ongoing": "Ongoing",
+      "completed": "Completed",
+      "planned": "Planned"
+    },
+    "labels": {
+      "team": "Team",
+      "funding": "Funding",
+      "dates": "Dates",
+      "relatedPublications": "Related Publications"
+    }
+  },
+  "achievements": {
+    "title": "Achievements",
+    "categories": {
+      "all": "All",
+      "award": "Awards",
+      "grant": "Grants",
+      "membership": "Memberships",
+      "talk": "Invited Talks",
+      "other": "Other"
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "readingTime": "{minutes} min read",
+    "toc": "Table of Contents",
+    "share": "Share",
+    "copyLink": "Copy link",
+    "publishedOn": "Published on {date}"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Email, phone, and academic profiles — or drop a message below.",
+    "email": "Email",
+    "phone": "Phone",
+    "office": "Office",
+    "responseNote": "I typically reply to academic inquiries within 3–5 working days.",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send message",
+      "sending": "Sending…",
+      "success": "Thank you — your message has been sent.",
+      "error": "Sorry, something went wrong. Please try again."
+    },
+    "social": {
+      "scholar": "Google Scholar",
+      "orcid": "ORCID",
+      "researchgate": "ResearchGate",
+      "linkedin": "LinkedIn",
+      "twitter": "Twitter / X",
+      "github": "GitHub"
+    }
+  },
+  "admin": {
+    "title": "Admin",
+    "login": "Sign in",
+    "email": "Email",
+    "password": "Password",
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "dashboard": "Dashboard",
+    "publications": "Publications",
+    "projects": "Projects",
+    "achievements": "Achievements",
+    "posts": "Posts",
+    "cv": "CV & Profile",
+    "inbox": "Inbox",
+    "importBib": "Import BibTeX",
+    "new": "New",
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirmDelete": "Are you sure you want to delete this item?",
+    "bibtex": {
+      "drop": "Drop a .bib file here or click to upload",
+      "parsed": "Parsed {count} entries",
+      "import": "Import {count} entries",
+      "paste": "…or paste BibTeX here"
+    }
+  },
+  "footer": {
+    "madeBy": "© {year} Ibrahim bin Saleh Al-Mutaz. All rights reserved."
+  },
+  "common": {
+    "loading": "Loading…",
+    "error": "Something went wrong.",
+    "back": "Back",
+    "readMore": "Read more"
+  }
+}

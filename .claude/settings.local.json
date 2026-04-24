@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc *)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(npm run *)",
+      "Bash(echo \"PID=$!\")",
+      "Bash(curl -s http://localhost:3001/en)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/en)",
+      "Bash(curl -s -o /dev/null -w \" %{http_code}\" http://localhost:3000/ar)",
+      "Bash(curl -s http://localhost:3000/en)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/ar)",
+      "Bash(python3 -c \"import json,sys; logs=json.load\\(sys.stdin\\); errors=[l for l in logs if l.get\\('type'\\)=='error']; print\\('\\\\n'.join\\(l['text'][:300] for l in errors[:20]\\)\\)\")",
+      "Bash(python3 -c ' *)",
+      "Bash(curl -s http://localhost:3000/ar)",
+      "Bash(python3 -u -c ' *)",
+      "Bash(curl -s 'https://aiiewkvyfxytfsnbdirf.supabase.co/rest/v1/profile?select=id&limit=1' -H 'apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFpaWV3a3Z5Znh5dGZzbmJkaXJmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzcwMzk2ODcsImV4cCI6MjA5MjYxNTY4N30.omYEFZ6K-iVmrS68kihKIurt0a039slHW5apPm3tRn8' -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFpaWV3a3Z5Znh5dGZzbmJkaXJmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzcwMzk2ODcsImV4cCI6MjA5MjYxNTY4N30.omYEFZ6K-iVmrS68kihKIurt0a039slHW5apPm3tRn8')",
+      "Bash(curl -s -X POST https://aiiewkvyfxytfsnbdirf.supabase.co/auth/v1/admin/users -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFpaWV3a3Z5Znh5dGZzbmJkaXJmIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3NzAzOTY4NywiZXhwIjoyMDkyNjE1Njg3fQ.aTwSY8866MhepOvYKxFPF9yhZWo-a_gs37uu1aQ3nSc' -H 'Content-Type: application/json' -H 'apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFpaWV3a3Z5Znh5dGZzbmJkaXJmIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3NzAzOTY4NywiZXhwIjoyMDkyNjE1Njg3fQ.aTwSY8866MhepOvYKxFPF9yhZWo-a_gs37uu1aQ3nSc' -d '{\"email\":\"ismosab3@gmail.com\",\"password\":\"Admin@2026!Mutaz\",\"email_confirm\":true}')"
+    ]
+  }
+}

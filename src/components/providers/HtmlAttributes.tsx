@@ -1,0 +1,11 @@
+'use client';
+import { useEffect } from 'react';
+import { isRtl } from '@/lib/locale-config';
+
+export function HtmlAttributes({ locale }: { locale: string }) {
+  useEffect(() => {
+    document.documentElement.lang = locale;
+    document.documentElement.dir = isRtl(locale) ? 'rtl' : 'ltr';
+  }, [locale]);
+  return null;
+}

@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 215 58% 25%;          /* #1e3a5f navy */
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 221 83% 53%;        /* #2563eb blue */
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 215 19% 47%;           /* #64748b slate */
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 215 58% 25%;
+
+    --surface: 210 40% 98%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 222 47% 8%;
+    --foreground: 210 40% 98%;
+
+    --card: 222 47% 11%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222 47% 11%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 215 58% 15%;
+
+    --secondary: 221 83% 63%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 215 19% 65%;
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217 33% 20%;
+    --input: 217 33% 20%;
+    --ring: 212 72% 70%;
+
+    --surface: 222 47% 11%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: 'cv11', 'ss01';
+    line-height: 1.65;
+  }
+
+  h1, h2, h3, h4 { @apply font-semibold tracking-tight text-foreground; }
+  h1 { @apply text-3xl md:text-4xl; }
+  h2 { @apply text-2xl md:text-3xl; }
+  h3 { @apply text-xl md:text-2xl; }
+
+  body { font-family: var(--font-arabic, system-ui, sans-serif); }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+}
+
+@layer components {
+  .prose-academic {
+    @apply max-w-none text-foreground leading-relaxed;
+  }
+  .prose-academic h2 { @apply mt-10 mb-4; }
+  .prose-academic h3 { @apply mt-8 mb-3; }
+  .prose-academic p  { @apply my-4; }
+  .prose-academic ul { @apply list-disc ps-6 my-4 space-y-1; }
+  .prose-academic ol { @apply list-decimal ps-6 my-4 space-y-1; }
+  .prose-academic a  { @apply text-secondary underline underline-offset-2 hover:opacity-80; }
+  .prose-academic code { @apply rounded bg-muted px-1 py-0.5 text-sm; }
+  .prose-academic blockquote { @apply border-s-4 border-accent/40 ps-4 italic text-muted-foreground; }
+
+  .card-academic {
+    @apply rounded-lg border bg-card text-card-foreground shadow-sm transition-shadow hover:shadow-md;
+  }
+}
+
+/* ---- Print: clean academic CV ---- */
+@media print {
+  nav, footer, .no-print { display: none !important; }
+  body { background: #fff !important; color: #000 !important; }
+  main { max-width: 100% !important; padding: 0 !important; }
+  a { color: #000 !important; text-decoration: none !important; }
+  .card-academic { box-shadow: none !important; border: 1px solid #ddd !important; page-break-inside: avoid; }
+  h1, h2, h3 { color: #000 !important; }
+  .print-only { display: block !important; }
+}
+.print-only { display: none; }
