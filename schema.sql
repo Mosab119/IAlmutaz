@@ -124,18 +124,11 @@ alter table posts enable row level security;
 alter table contact_submissions enable row level security;
 alter table profile enable row level security;
 
--- Helper: is the current user the admin?
-create or replace function is_admin() returns boolean
-language sql stable security definer as $$
-  select coalesce(
-    (select auth.jwt() ->> 'email' = current_setting('app.admin_email', true)),
-    false
-  );
+-- Security-definer helper avoids infinite recursion in profile policies
+create or replace function get_admin_email()
+returns text language sql stable security definer as $$
+  select email from public.profile where id = 1;
 $$;
-
--- NOTE: the function above reads a GUC. In practice Supabase projects typically
--- gate admin via the email claim directly. We use a simpler policy below that
--- checks the JWT email against the value stored in the `profile.email` row.
 
 -- Public read
 create policy "public read publications" on publications for select using (true);
@@ -146,33 +139,33 @@ create policy "public read profile"      on profile      for select using (true)
 
 -- Admin writes (authenticated user whose email matches profile.email)
 create policy "admin write publications" on publications for all
-  using (auth.jwt() ->> 'email' = (select email from profile where id = 1))
-  with check (auth.jwt() ->> 'email' = (select email from profile where id = 1));
+  using (auth.jwt() ->> 'email' = get_admin_email())
+  with check (auth.jwt() ->> 'email' = get_admin_email());
 
 create policy "admin write projects" on projects for all
-  using (auth.jwt() ->> 'email' = (select email from profile where id = 1))
-  with check (auth.jwt() ->> 'email' = (select email from profile where id = 1));
+  using (auth.jwt() ->> 'email' = get_admin_email())
+  with check (auth.jwt() ->> 'email' = get_admin_email());
 
 create policy "admin write achievements" on achievements for all
-  using (auth.jwt() ->> 'email' = (select email from profile where id = 1))
-  with check (auth.jwt() ->> 'email' = (select email from profile where id = 1));
+  using (auth.jwt() ->> 'email' = get_admin_email())
+  with check (auth.jwt() ->> 'email' = get_admin_email());
 
 create policy "admin write posts" on posts for all
-  using (auth.jwt() ->> 'email' = (select email from profile where id = 1))
-  with check (auth.jwt() ->> 'email' = (select email from profile where id = 1));
+  using (auth.jwt() ->> 'email' = get_admin_email())
+  with check (auth.jwt() ->> 'email' = get_admin_email());
 
 create policy "admin all posts select" on posts for select
-  using (auth.jwt() ->> 'email' = (select email from profile where id = 1));
+  using (auth.jwt() ->> 'email' = get_admin_email());
 
 create policy "admin write profile" on profile for all
-  using (auth.jwt() ->> 'email' = (select email from profile where id = 1))
-  with check (auth.jwt() ->> 'email' = (select email from profile where id = 1));
+  using (auth.jwt() ->> 'email' = get_admin_email())
+  with check (auth.jwt() ->> 'email' = get_admin_email());
 
 -- Contact submissions: anon may insert; only admin may read
 create policy "anyone insert contact" on contact_submissions for insert
   with check (true);
 create policy "admin read contact" on contact_submissions for select
-  using (auth.jwt() ->> 'email' = (select email from profile where id = 1));
+  using (auth.jwt() ->> 'email' = get_admin_email());
 
 -- ----------------------------------------------------------------------------
 -- Seed data — Prof. Ibrahim Al-Mutaz placeholders
